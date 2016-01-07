@@ -6,7 +6,7 @@ Provide a suite of lightweight, interoperable, reactive services and components 
 
 ### In Progress
 - [Store](https://github.com/ngrx/store) - in-memory state management inspired by [redux](redux.js.org)
-- [DB](https://github.com/ngrx/db) - persistent database for offline and cache use powered by [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API
+- [DB](https://github.com/ngrx/db) - persistent database for offline and cache use powered by [IndexedDB](https://developer.mozilla.org/en-US/docs/Web/API/IndexedDB_API)
 
 ### Planned
 - API - Http / RESTful API client built on top of ng2's Http
